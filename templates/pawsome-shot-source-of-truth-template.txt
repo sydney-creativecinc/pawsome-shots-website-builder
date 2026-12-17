@@ -10,7 +10,7 @@ Use this document as the authoritative source for Pawsome Shots facts and decisi
 
 1. PROJECT OVERVIEW
 Organization name: Pawsome Shots
-Photographer: Ryan (surname and approved biography: TBD)
+Photographer: Ryan McBride
 Business: Fine art studio pet portrait photography, specializing in dogs.
 Primary market: San Diego, California area.
 Primary audience: People in the San Diego area who have a dog.
@@ -33,7 +33,16 @@ Last verified: Provided by project owner on 2026-12-17
 
 4. PRODUCTS OR SERVICES
 Offering: Fine art studio pet portrait session for dogs
-Description, session length, deliverables, pricing, availability, booking deposit, and policies: TBD
+Session length: Approximately two hours.
+Session locations: East Village studio or on location where the dog is most comfortable.
+Preparation: The client completes a questionnaire about their dog. Clients are encouraged to bring favorite treats; Ryan supplies treats, water, and toys.
+Session structure: First half-hour for the dog to get acquainted, followed by photography.
+Image selection: Guided online gallery; Ryan helps clients choose favorites and artwork sizes.
+Artwork: Fine art prints on acrylic, metal, or framed canvas in a range of sizes, plus digital copies.
+Delivery: Artwork arrives within two weeks, ready to hang/share/treasure.
+Donation: 10% of every session goes to dog rescue organizations, including Animal Pad of San Diego, Frosted Faces for Senior Dogs, Helen Woodward Animal Rescue, and IFAW.
+Senior offer: Dogs age seven and older receive a Senior Package. Package price and exact inclusions: TBD.
+Availability, prices, booking deposit, cancellation/refund policies, and any other terms: TBD.
 Do not invent package names, prices, inclusions, or results.
 
 5. LOCATIONS AND MARKETS
@@ -44,7 +53,7 @@ Currency, if pricing is published: TBD
 
 6. BRAND AND WRITING
 Brand name spelling: Pawsome Shots
-Photographer name: Ryan; further bio details TBD
+Photographer name: Ryan McBride; approved biography is included below
 Brand colors supplied by owner:
 - #2D383D
 - #5B666A
@@ -52,7 +61,7 @@ Brand colors supplied by owner:
 - #E0E4E6
 Logo: Owner will add approved logo manually to assets.
 Real photographs: Owner will add approved photos manually to assets.
-Brand voice and additional wording preferences: TBD
+Brand voice: Calm, patient, welcoming, fine art focused, and attentive to each dog’s personality. Additional wording preferences: TBD
 
 7. TRUST AND EVIDENCE
 Use only the testimonials reproduced below unless the owner supplies additional approved proof. Do not alter their meaning or attribution. Confirm permission and final display formatting with the owner before publication if needed.
@@ -73,7 +82,19 @@ The photographer Ryan was great with my dog Slugo. Ryan had a very calm demeanor
 Ryan was so patient and easygoing, and he made the whole session fun and relaxed. He took his time and really worked with our dogs instead of rushing them. You can tell he genuinely loves animals. The photos are amazing and captured their personalities perfectly. We’re so grateful to have these memories.
 — Charlie and Daisy; Pamela and Rudy (confirm preferred attribution formatting)
 
-Credentials, case studies, and measurable results: TBD. Do not invent any.
+Approved biography, supplied by Ryan:
+
+ABOUT THE PHOTOGRAPHER — RYAN MCBRIDE
+I’ve been a professional photographer for about a decade, though the origin story goes much further back to snapping pictures on my phone wherever my careers as a paramedic and flight attendant took me. It’s a habit and a nod to my dad, the family’s unofficial paparazzo. Then an ordinary trip to Costco led to an impulse buy of a Canon Rebel T3 for $300. I signed up for a class at San Diego City College that same week, and that was it. I was hooked. That camera still sits on my desk, like a little shrine to the decision that changed my professional life. I have since upgraded my camera to a Sony, and I enjoy the full-frame world it has to offer!
+
+THE STORY BEHIND PAWSOMESHOTS — HOW PAWSOMESHOTS BEGAN
+The turning point came when I attended professional photography conferences that took my raw enthusiasm and taught me fine art photography techniques. I practiced photographing family and friends’ dogs and capturing candid moments around town. As part of my work, I volunteer my paramedic skills on medical trips to Vietnam and the Philippines. While there, I kept seeing the wild, local street dogs who, unbothered and apparently camera-ready, would walk up to me and pose! I realized dogs were a natural subject. Once back home, I started asking dog owners on the street if I could take a few shots. Nobody ever said no, and I’d text the photos and get back some version of “I can’t believe that’s my dog. These photos are amazing!” And that’s when Pawsomeshots was born.
+
+WHY RYAN IS GOOD AT THIS
+Years of walking into someone’s worst moment as a paramedic and a few years of reading a stranger’s body language thirty thousand feet up as a flight attendant taught me to slow down, stay calm, and quickly earn people’s trust. It turns out to work with dogs, too. It works whether your dog needs a minute to warm up or greets me at the door with a tail wag like we’re old friends. Either way, I know how to read what’s happening and wait for the real moment instead of forcing one. Though I’ll say, talking down a nervous Chihuahua is a different skill set than talking down a nervous passenger: one of them bites less.
+
+Approved community involvement: Ryan volunteers for intake photography with the San Diego Humane Society and Hearts Speak to help dogs find homes.
+Credentials beyond the supplied biography, case studies, and measurable results: TBD. Do not invent any.
 
 8. POLICIES AND REQUIREMENTS
 Contact form: one form only, on the Contact page.
@@ -93,4 +114,4 @@ Follow the project SEO/AEO and UI/UX guide files in guides/.
 See the project owner’s answers requested in chat. At minimum confirm the photographer bio, session details, pricing/policies, service boundaries, page keywords, and contact form behavior.
 
 11. CHANGE LOG
-2026-12-17: Filled with owner-provided business description, audience, San Diego location, colors, contact details, testimonials, page list, and contact form fields. Remaining unknowns marked TBD.
+2026-12-17: Filled with owner-provided business description, audience, San Diego location, colors, contact details, testimonials, page list, contact form fields, Ryan McBride biography, session process, artwork details, charitable giving, senior package, and volunteer work. Remaining unknowns marked TBD.
