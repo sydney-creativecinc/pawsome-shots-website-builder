@@ -3,12 +3,12 @@ PAWSOME SHOTS — CONTACT PAGE BRIEF
 Page name: Contact (also referred to as Contact Us; this is one page)
 Purpose: Let prospective clients contact Ryan about booking a session.
 Audience: Dog owners in the San Diego area.
-Primary target keyword/query: TBD — owner input needed.
-H1: TBD until the exact primary target keyword is confirmed.
+Primary target keyword/query: Unimportant for the current phase; leave unset and do not ask now.
+H1: Use a clear, natural heading based on the approved page content; keyword matching is unimportant for the current phase.
 Primary action: Submit the contact form or use the listed contact details.
 Approved contact information:
 - Address: 406 9th Ave, Suite 209, San Diego, CA
 - Map: https://maps.app.goo.gl/q3L5KzR8oEu7Ve176
 - Phone: 760-420-7926
 - Email: ryan@pawsomeshots.com
-One contact form only, with exactly these fields: Name, Phone, Email. Whether each field is required, form destination, privacy wording, and success message: TBD. Do not add a separate booking form.
+One contact form only, with exactly these fields: Name, Phone, Email. Whether each field is required, form destination, privacy wording, and success message are unimportant for the current phase; do not ask now or block the current build. Keep the form to the three approved fields. Do not add a separate booking form.
