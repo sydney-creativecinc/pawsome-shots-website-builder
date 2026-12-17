@@ -1,113 +1,96 @@
-PROJECT SOURCE OF TRUTH
-Reusable project facts, decisions, and constraints for AI website builders
-
-Version:
-Last updated:
-Project owner:
-Status: Draft / Approved
+PAWSOME SHOTS — PROJECT SOURCE OF TRUTH
+Project facts, decisions, and constraints for AI website builders
+Version: 1.0
+Last updated: 2026-12-17
+Project owner: TBD
+Status: Draft — confirm TBD items before launch
 
 INSTRUCTIONS FOR THE AI BUILDER
-Use this document as the authoritative source for project facts and decisions.
-Do not invent or infer missing business facts, prices, policies, credentials,
-testimonials, metrics, locations, or product capabilities.
-If information is marked TBD, keep it as a clearly labeled placeholder and
-list it for owner review.
-If sources conflict, flag the conflict instead of choosing one silently.
+Use this document as the authoritative source for Pawsome Shots facts and decisions. Do not invent missing facts, prices, policies, credentials, hours, service details, testimonials, locations, or results. Mark unresolved information TBD and list it for owner review. If sources conflict, flag the conflict.
 
 1. PROJECT OVERVIEW
-Organization or project name:
-Website URL:
-What the organization does:
-Primary products or services:
-Primary business goal:
-Primary website action:
-Other important actions:
+Organization name: Pawsome Shots
+Photographer: Ryan (surname and approved biography: TBD)
+Business: Fine art studio pet portrait photography, specializing in dogs.
+Primary market: San Diego, California area.
+Primary audience: People in the San Diego area who have a dog.
+Primary website goal: Explain the portrait session and help prospective clients contact Ryan to book a session.
+Primary website action: Contact Ryan about booking a session.
 
 2. AUDIENCES
-Audience:
-Their needs or problems:
-What they need to know before taking action:
-Important exclusions or limitations:
-
-[Repeat for each audience]
+Audience: Dog owners in the San Diego area
+Needs: Learn about the studio portrait session, view portrait examples, understand the experience, and ask about booking.
+Important limitations or exclusions: TBD
 
 3. APPROVED BUSINESS FACTS
-Fact:
-Approved wording:
-Source or approver:
-Last verified:
-
-[Repeat as needed]
+Business name: Pawsome Shots
+Approved description: Dog photography, specifically fine art studio pet portraits.
+Studio address: 406 9th Ave, Suite 209, San Diego, CA
+Map link: https://maps.app.goo.gl/q3L5KzR8oEu7Ve176
+Phone: 760-420-7926
+Email: ryan@pawsomeshots.com
+Last verified: Provided by project owner on 2026-12-17
 
 4. PRODUCTS OR SERVICES
-Name:
-Description:
-Who it is for:
-What is included:
-Price or pricing method:
-Availability:
-Limitations or exclusions:
-Related policies:
-Approved claims:
-
-[Repeat for each product or service]
+Offering: Fine art studio pet portrait session for dogs
+Description, session length, deliverables, pricing, availability, booking deposit, and policies: TBD
+Do not invent package names, prices, inclusions, or results.
 
 5. LOCATIONS AND MARKETS
-Location or market:
-Address or service area:
-Contact details:
-Hours:
-Languages:
-Currency and units:
-Availability or restrictions:
-
-[Repeat as needed]
+Studio location: 406 9th Ave, Suite 209, San Diego, CA
+Service area: San Diego area; precise boundary or travel policy: TBD
+Language: TBD
+Currency, if pricing is published: TBD
 
 6. BRAND AND WRITING
-Brand personality:
-Preferred tone:
-Words or phrases to use:
-Words or claims to avoid:
-Approved tagline:
-Writing examples:
-Existing brand colors, fonts, and logo files:
+Brand name spelling: Pawsome Shots
+Photographer name: Ryan; further bio details TBD
+Brand colors supplied by owner:
+- #2D383D
+- #5B666A
+- #B1B6BA
+- #E0E4E6
+Logo: Owner will add approved logo manually to assets.
+Real photographs: Owner will add approved photos manually to assets.
+Brand voice and additional wording preferences: TBD
 
 7. TRUST AND EVIDENCE
-Approved credentials:
-Approved case studies or results:
-Approved testimonials and permission status:
-Research, sources, or documentation:
-Claims requiring qualification:
+Use only the testimonials reproduced below unless the owner supplies additional approved proof. Do not alter their meaning or attribution. Confirm permission and final display formatting with the owner before publication if needed.
+
+“Ryan was SO great with our little guy.”
+Loreto was a bit nervous and Ryan was patient and calming. Made the whole experience pleasant for us! I loved getting to sit and hold my little guy for a few of the photos too! I highly recommend Ryan. The photos turned out great!
+— Loreto & Meghan
+
+“Ryan at Pawsomeshots Photography is the best!”
+Booking the session was simple and the photoshoot with Jasper couldn’t have come out any better! I was nervous going into it because Jasper is a very energetic dog, so I was not sure how he would be able to sit through the whole shoot. Ryan is great with dogs and made Jasper feel right at home!
+— Jasper & Chase
+
+“The experience with Pawsomeshots Photography was amazing!”
+The photographer Ryan was great with my dog Slugo. Ryan had a very calm demeanor and Slugo felt very comfortable with him. The studio space was clean and comfortable and Ryan thought of everything from treats to some fun accessories and even a bowl for water. And best of all, we have some amazing images of Slugo that we will cherish forever!
+— Slugo & Jessica
+
+“We had such a great experience with Ryan!”
+Ryan was so patient and easygoing, and he made the whole session fun and relaxed. He took his time and really worked with our dogs instead of rushing them. You can tell he genuinely loves animals. The photos are amazing and captured their personalities perfectly. We’re so grateful to have these memories.
+— Charlie and Daisy; Pamela and Rudy (confirm preferred attribution formatting)
+
+Credentials, case studies, and measurable results: TBD. Do not invent any.
 
 8. POLICIES AND REQUIREMENTS
-Shipping, returns, cancellation, or refund policy:
-Privacy and consent requirements:
-Accessibility requirements:
-Legal or regulatory wording:
-Required disclaimers:
-Platform or integration requirements:
-Content that must remain unchanged:
+Contact form: one form only, on the Contact page.
+Contact form fields: Name, Phone, Email. Do not add other fields without owner approval.
+Required/optional status, form submission destination, confirmation message, and privacy notice: TBD.
+Other policies, legal wording, privacy/consent, and accessibility details: TBD.
 
 9. SITE-WIDE DECISIONS
-Preferred contact method:
-Primary call to action:
-Navigation requirements:
-SEO/AEO guide to follow:
-UI/UX standards guide to follow:
-Analytics or measurement requirements:
+Planned pages: Home, About Ryan, Gallery, The Experience, Contact (also called Contact Us; one page only).
+Home page primary target keyword/H1: Fine Art Studio Pet Portraits in San Diego
+Other page target keywords: TBD; do not guess or publish exact-match H1s until supplied.
+Primary call to action: Contact Ryan to ask about booking a session. Exact button label and destination: TBD.
+Platform and integrations: TBD.
+Follow the project SEO/AEO and UI/UX guide files in guides/.
 
 10. OPEN ITEMS — DO NOT GUESS
-Question or missing fact:
-Pages or features affected:
-Placeholder wording to use:
-Person responsible:
-Needed by:
-
-[Repeat for each open item]
+See the project owner’s answers requested in chat. At minimum confirm the photographer bio, session details, pricing/policies, service boundaries, page keywords, and contact form behavior.
 
 11. CHANGE LOG
-Date:
-What changed:
-Approved by:
-
-[Repeat for each update]
+2026-12-17: Filled with owner-provided business description, audience, San Diego location, colors, contact details, testimonials, page list, and contact form fields. Remaining unknowns marked TBD.
