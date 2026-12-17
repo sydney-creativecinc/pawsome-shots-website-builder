@@ -105,13 +105,17 @@ Other policies, legal wording, privacy/consent, and accessibility details: TBD.
 9. SITE-WIDE DECISIONS
 Planned pages: Home, About Ryan, Gallery, The Experience, Contact (also called Contact Us; one page only).
 Home page primary target keyword/H1: Fine Art Studio Pet Portraits in San Diego
-Other page target keywords: TBD; do not guess or publish exact-match H1s until supplied.
-Primary call to action: Contact Ryan to ask about booking a session. Exact button label and destination: TBD.
+Other page target keywords: Unimportant for the current phase. Leave unset and do not ask the owner now. This does not block the current build; do not invent keyword targets.
+Primary call to action: Contact Ryan to ask about booking a session. Exact button label and destination: Unimportant for the current phase; use the existing Contact page link and clear natural wording.
 Platform and integrations: TBD.
 Follow the project SEO/AEO and UI/UX guide files in guides/.
 
-10. OPEN ITEMS — DO NOT GUESS
-See the project owner’s answers requested in chat. At minimum confirm the photographer bio, session details, pricing/policies, service boundaries, page keywords, and contact form behavior.
+10. DEFERRED DETAILS — UNIMPORTANT FOR THE CURRENT PHASE
+The owner has marked the following as unimportant right now. Do not keep asking and do not block the current build on these items. Keep them unset or use a clearly non-final placeholder where necessary; do not invent factual business details.
+- Target keywords for About Ryan, Gallery, The Experience, and Contact.
+- Booking workflow details and contact form submission destination, required-field status, and confirmation message. The form itself should still have only Name, Phone, and Email.
+- Pricing, exact Senior Package inclusions, availability, hours, and cancellation/refund policies.
+- Exact service-area boundaries beyond the San Diego area.
 
 11. CHANGE LOG
 2026-12-17: Filled with owner-provided business description, audience, San Diego location, colors, contact details, testimonials, page list, contact form fields, Ryan McBride biography, session process, artwork details, charitable giving, senior package, and volunteer work. Remaining unknowns marked TBD.
