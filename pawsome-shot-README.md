@@ -16,3 +16,8 @@ Project-specific prompts and briefs for the Pawsome Shots website, a fine art st
 The brand colors provided are `#2D383D`, `#5B666A`, `#B1B6BA`, and `#E0E4E6`. The owner will add the approved logo and real photographs manually to the asset folders.
 
 Use `TBD` for details not yet confirmed. Do not invent session details, pricing, hours, business credentials, or other claims. The contact form should contain only Name, Phone, and Email fields. “Contact” and “Contact Us” refer to the same page.
+
+
+## Deferred details
+
+The owner marked remaining page keywords, booking/form configuration, pricing and package specifics, hours, policies, and exact service-area boundaries as unimportant for the current phase. Keep them unset, do not ask about them now, and do not block the current design on them. Do not invent factual claims.
