@@ -1,127 +1,72 @@
-WEBSITE DESIGN BRIEF TEMPLATE
-Reusable visual and interaction direction for AI website builders
+PAWSOME SHOTS — WEBSITE DESIGN BRIEF
+Visual and interaction direction for AI website builders
 
 PROJECT
-Project or website name:
-Website URL or working domain:
-Business or organization type:
-Project owner:
-Prepared by:
-Last updated:
-Status: Draft / Approved
+Project: Pawsome Shots
+Business: Fine art studio dog portrait photography
+Market: San Diego, California area
+Project owner: TBD
+Last updated: 2026-12-17
+Status: Draft — confirm TBD items before launch
 
 REFERENCE DOCUMENTS
-Project source-of-truth document:
-SEO/AEO standards document:
-UI/UX standards document:
-Page-by-page briefs:
+Source of truth: templates/pawsome-shot-source-of-truth-template.txt
+SEO/AEO standards: guides/pawsome-shot-seo-aeo-standards.txt
+UI/UX standards: guides/pawsome-shot-ui-ux-standards.txt
+Page briefs: pages/
 
 INSTRUCTIONS FOR THE AI BUILDER
-Use this brief to establish a coherent design direction for the whole website. Treat the project source-of-truth as authoritative for facts. Follow the UI/UX standards and page-by-page briefs. Do not invent brand assets, claims, customer proof, metrics, or product capabilities. If an essential decision is missing, ask or record an assumption for review. Do not add decorative patterns without a clear purpose.
+Build a website that helps San Diego-area dog owners understand the fine art studio portrait experience, view real portraits, learn about Ryan, and contact him about booking. Treat the source-of-truth file as authoritative. Do not invent business details, pricing, session specifics, credentials, claims, or customer proof. Use the owner-provided colors. The owner will add the logo and real photographs manually; do not substitute stock-looking portraits or present generated dog/client imagery as actual Pawsome Shots work. Mark missing content and assets as TBD/placeholders.
 
 1. PROJECT AND AUDIENCE
-What the organization or product does:
-Primary audiences:
-What visitors need to accomplish:
-Most important user journeys:
-Primary conversion or action:
-Secondary goals:
-Devices or contexts of use:
+Primary audience: Dog owners in the San Diego area.
+What visitors need to do: Understand the session, see portrait examples, learn about Ryan, and contact the studio about booking.
+Primary action: Contact Ryan about booking a session.
+Other user journeys: TBD.
 
 2. BRAND FOUNDATION
-Brand personality — choose a few specific words:
-How the brand should feel:
-How the brand should not feel:
-Approved tagline or key message:
-Preferred writing tone:
-Words, phrases, or claims to use:
-Words, phrases, or visual cues to avoid:
+Business name: Pawsome Shots
+Photographer: Ryan; approved surname and biography: TBD.
+Brand personality and writing tone: TBD.
+Approved description: Fine art studio pet portraits, specifically dog photography.
+Additional wording to use or avoid: TBD.
 
 3. DESIGN DIRECTION
-One-sentence design concept:
-Visual qualities to emphasize:
-Layout approach:
-Typography approach:
-Color approach:
-Image or illustration approach:
-Motion approach:
-Why this direction fits the audience and project:
+Design direction: TBD — do not impose an unapproved style. Create a polished, art-focused presentation that lets approved portraits lead, after checking the actual supplied assets and any owner guidance.
+Colors supplied by owner:
+- Deep charcoal: #2D383D
+- Slate: #5B666A
+- Gray: #B1B6BA
+- Pale gray: #E0E4E6
+Typography, layout, imagery, motion, and specific design references: TBD.
 
 4. BRAND ASSETS AND VISUAL REFERENCES
-Logo files and usage guidance:
-Brand colors and approved color values:
-Fonts and licensing/availability:
-Photography or illustration library:
-Icon set or visual assets:
-Reference sites or examples:
-What specifically works in each reference:
-What should not be copied:
+Logo: Owner will add manually under assets/.
+Real photographs: Owner will add manually under assets/images/.
+Fonts and image use/credit guidance: TBD.
+Design reference images: None supplied yet; references folder is for inspiration only.
 
 5. SITE-WIDE STRUCTURE
-Required page list:
-Global navigation items:
-Primary navigation action:
-Footer content and links:
-Shared components:
-Search, account, cart, or other global tools:
+Pages: Home, About Ryan, Gallery, The Experience, Contact.
+“Contact” and “Contact Us” are the same page, not separate pages.
+Navigation labels, footer content, and shared components: TBD.
 
 6. COMPONENT AND INTERACTION STANDARDS
-Buttons and link hierarchy:
-Forms and input behavior:
-Cards, lists, tables, or other content patterns:
-Navigation on desktop:
-Navigation on mobile:
-Dialogs, menus, tabs, or accordions:
-Hover, focus, active, disabled, and error states:
-Loading, empty, success, and unavailable states:
-Motion and reduced-motion behavior:
+Use one contact form only, on the Contact page. Form fields: Name, Phone, Email. Do not add extra fields unless approved.
+Submission destination, required/optional status, validation, confirmation, and privacy notice: TBD.
+Booking, payment, calendar, gallery, and other integrations: TBD.
 
 7. RESPONSIVE AND ACCESSIBILITY REQUIREMENTS
-Supported screen sizes or device priorities:
-Small-screen behavior:
-Keyboard navigation needs:
-Screen reader and semantic structure needs:
-Contrast and text readability requirements:
-Image alternatives and captions:
-Touch target considerations:
-Other accessibility requirements:
+Create responsive mobile, tablet, and desktop layouts. Meet the standards in the UI/UX guide. Detailed accessibility preferences: TBD.
 
 8. CONTENT AND ASSET RULES
-Approved source for copy and facts:
-Available real content and imagery:
-Missing content/assets that need placeholders:
-Content that must not be altered:
-Rules for representing testimonials, metrics, clients, or credentials:
-Image use and licensing rules:
+Use verified information and approved testimonials in the source of truth. Only display real portraits provided by the owner as portfolio work. Do not fabricate imagery, reviews, client logos, metrics, or credentials.
 
 9. EXPLICIT EXCLUSIONS
-List visual styles, components, or behaviors that should not be used:
-
-Examples to consider: excessive pill tags; fake pulsing status indicators; decorative zero-padded counters; giant vanity metrics; unrequested FAQ blocks; stock-looking portraits; awkward forced line breaks; inconsistent type scales; excessive gradients, shadows, or cards; autoplay or intrusive popups.
-
-Project-specific exclusions:
+Follow the full exclusions in the UI/UX guide. Do not use generic stock-looking portraits, fake reviews, invented statistics, fake status indicators, or content not supported by the source of truth.
 
 10. TECHNICAL AND OPERATIONAL CONSTRAINTS
-Website platform or framework:
-Existing components or design system to preserve:
-Required integrations:
-Performance constraints:
-Localization requirements:
-Privacy or consent requirements:
-Browser/device constraints:
+Platform, domain, integrations, analytics, privacy/legal requirements: TBD.
 
 11. REVIEW AND APPROVAL
-Who approves the visual direction:
-What must be reviewed before implementation:
-What must be checked after implementation:
-Known risks or unresolved choices:
-
-DESIGN REVIEW CHECKLIST
-[ ] Design direction follows the project’s audience, purpose, and real content.
-[ ] Typography, spacing, colors, and components form a consistent system.
-[ ] Layouts support the stated user journeys and actions.
-[ ] Mobile, tablet, and desktop layouts work with real content.
-[ ] Interactions have clear states and are keyboard accessible.
-[ ] Accessibility and reduced-motion needs are addressed.
-[ ] No prohibited AI-isms, invented proof, or decorative elements without purpose remain.
-[ ] Missing assets and assumptions are clearly listed for owner review.
+Owner approval required for final copy, photography, exact SEO keywords/H1s, prices/session details, form behavior, testimonials/attributions, and business policies.
