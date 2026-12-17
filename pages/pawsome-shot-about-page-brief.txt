@@ -6,5 +6,16 @@ Audience: Dog owners in the San Diego area.
 Primary target keyword/query: TBD — owner input needed.
 H1: TBD until the exact primary target keyword is confirmed.
 Primary action: Contact Ryan about booking; CTA wording/destination TBD.
-Content: Approved biography, background, approach, and qualifications are TBD. Do not invent surname, experience, awards, credentials, or personal history.
+Content — use Ryan’s supplied first-person biography without inventing details:
+
+ABOUT THE PHOTOGRAPHER — RYAN MCBRIDE
+I’ve been a professional photographer for about a decade, though the origin story goes much further back to snapping pictures on my phone wherever my careers as a paramedic and flight attendant took me. It’s a habit and a nod to my dad, the family’s unofficial paparazzo. Then an ordinary trip to Costco led to an impulse buy of a Canon Rebel T3 for $300. I signed up for a class at San Diego City College that same week, and that was it. I was hooked. That camera still sits on my desk, like a little shrine to the decision that changed my professional life. I have since upgraded my camera to a Sony, and I enjoy the full-frame world it has to offer!
+
+HOW PAWSOMESHOTS BEGAN
+The turning point came when I attended professional photography conferences that took my raw enthusiasm and taught me fine art photography techniques. I practiced photographing family and friends’ dogs and capturing candid moments around town. As part of my work, I volunteer my paramedic skills on medical trips to Vietnam and the Philippines. While there, I kept seeing the wild, local street dogs who, unbothered and apparently camera-ready, would walk up to me and pose! I realized dogs were a natural subject. Once back home, I started asking dog owners on the street if I could take a few shots. Nobody ever said no, and I’d text the photos and get back some version of “I can’t believe that’s my dog. These photos are amazing!” And that’s when Pawsomeshots was born.
+
+WHY RYAN IS GOOD AT THIS
+Years of walking into someone’s worst moment as a paramedic and a few years of reading a stranger’s body language thirty thousand feet up as a flight attendant taught me to slow down, stay calm, and quickly earn people’s trust. It turns out to work with dogs, too. It works whether your dog needs a minute to warm up or greets me at the door with a tail wag like we’re old friends. Either way, I know how to read what’s happening and wait for the real moment instead of forcing one. Though I’ll say, talking down a nervous Chihuahua is a different skill set than talking down a nervous passenger: one of them bites less.
+
+Ryan also volunteers for intake photography with the San Diego Humane Society and Hearts Speak.
 Assets: Owner-provided portrait/photo TBD; do not use generic stock-looking portraits.
