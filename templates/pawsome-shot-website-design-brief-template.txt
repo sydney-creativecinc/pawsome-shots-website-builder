@@ -1,0 +1,127 @@
+WEBSITE DESIGN BRIEF TEMPLATE
+Reusable visual and interaction direction for AI website builders
+
+PROJECT
+Project or website name:
+Website URL or working domain:
+Business or organization type:
+Project owner:
+Prepared by:
+Last updated:
+Status: Draft / Approved
+
+REFERENCE DOCUMENTS
+Project source-of-truth document:
+SEO/AEO standards document:
+UI/UX standards document:
+Page-by-page briefs:
+
+INSTRUCTIONS FOR THE AI BUILDER
+Use this brief to establish a coherent design direction for the whole website. Treat the project source-of-truth as authoritative for facts. Follow the UI/UX standards and page-by-page briefs. Do not invent brand assets, claims, customer proof, metrics, or product capabilities. If an essential decision is missing, ask or record an assumption for review. Do not add decorative patterns without a clear purpose.
+
+1. PROJECT AND AUDIENCE
+What the organization or product does:
+Primary audiences:
+What visitors need to accomplish:
+Most important user journeys:
+Primary conversion or action:
+Secondary goals:
+Devices or contexts of use:
+
+2. BRAND FOUNDATION
+Brand personality — choose a few specific words:
+How the brand should feel:
+How the brand should not feel:
+Approved tagline or key message:
+Preferred writing tone:
+Words, phrases, or claims to use:
+Words, phrases, or visual cues to avoid:
+
+3. DESIGN DIRECTION
+One-sentence design concept:
+Visual qualities to emphasize:
+Layout approach:
+Typography approach:
+Color approach:
+Image or illustration approach:
+Motion approach:
+Why this direction fits the audience and project:
+
+4. BRAND ASSETS AND VISUAL REFERENCES
+Logo files and usage guidance:
+Brand colors and approved color values:
+Fonts and licensing/availability:
+Photography or illustration library:
+Icon set or visual assets:
+Reference sites or examples:
+What specifically works in each reference:
+What should not be copied:
+
+5. SITE-WIDE STRUCTURE
+Required page list:
+Global navigation items:
+Primary navigation action:
+Footer content and links:
+Shared components:
+Search, account, cart, or other global tools:
+
+6. COMPONENT AND INTERACTION STANDARDS
+Buttons and link hierarchy:
+Forms and input behavior:
+Cards, lists, tables, or other content patterns:
+Navigation on desktop:
+Navigation on mobile:
+Dialogs, menus, tabs, or accordions:
+Hover, focus, active, disabled, and error states:
+Loading, empty, success, and unavailable states:
+Motion and reduced-motion behavior:
+
+7. RESPONSIVE AND ACCESSIBILITY REQUIREMENTS
+Supported screen sizes or device priorities:
+Small-screen behavior:
+Keyboard navigation needs:
+Screen reader and semantic structure needs:
+Contrast and text readability requirements:
+Image alternatives and captions:
+Touch target considerations:
+Other accessibility requirements:
+
+8. CONTENT AND ASSET RULES
+Approved source for copy and facts:
+Available real content and imagery:
+Missing content/assets that need placeholders:
+Content that must not be altered:
+Rules for representing testimonials, metrics, clients, or credentials:
+Image use and licensing rules:
+
+9. EXPLICIT EXCLUSIONS
+List visual styles, components, or behaviors that should not be used:
+
+Examples to consider: excessive pill tags; fake pulsing status indicators; decorative zero-padded counters; giant vanity metrics; unrequested FAQ blocks; stock-looking portraits; awkward forced line breaks; inconsistent type scales; excessive gradients, shadows, or cards; autoplay or intrusive popups.
+
+Project-specific exclusions:
+
+10. TECHNICAL AND OPERATIONAL CONSTRAINTS
+Website platform or framework:
+Existing components or design system to preserve:
+Required integrations:
+Performance constraints:
+Localization requirements:
+Privacy or consent requirements:
+Browser/device constraints:
+
+11. REVIEW AND APPROVAL
+Who approves the visual direction:
+What must be reviewed before implementation:
+What must be checked after implementation:
+Known risks or unresolved choices:
+
+DESIGN REVIEW CHECKLIST
+[ ] Design direction follows the project’s audience, purpose, and real content.
+[ ] Typography, spacing, colors, and components form a consistent system.
+[ ] Layouts support the stated user journeys and actions.
+[ ] Mobile, tablet, and desktop layouts work with real content.
+[ ] Interactions have clear states and are keyboard accessible.
+[ ] Accessibility and reduced-motion needs are addressed.
+[ ] No prohibited AI-isms, invented proof, or decorative elements without purpose remain.
+[ ] Missing assets and assumptions are clearly listed for owner review.
