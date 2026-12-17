@@ -1,0 +1,123 @@
+PAGE-BY-PAGE BRIEF TEMPLATE
+Reusable page requirements for AI website builders
+
+PROJECT
+Project or website name:
+Website URL or working domain:
+Source-of-truth document:
+SEO/AEO standards document:
+UI/UX standards document:
+Prepared by:
+Last updated:
+
+INSTRUCTIONS FOR THE AI BUILDER
+Use one completed brief per page. Treat the approved project source-of-truth document as authoritative. Do not invent missing facts, features, prices, locations, testimonials, or claims. Keep TBD items as visible placeholders and list them for owner review. Follow the project SEO/AEO and UI/UX standards documents. Do not create extra pages or sections unless they support a stated user need or goal.
+
+PAGE BRIEF
+
+1. PAGE IDENTITY
+Page name:
+Page type: Home / Service / Product / Category / Article / About / Contact / Location / Landing / Other
+Current or planned URL:
+Page status: New / Existing / Update
+Related pages:
+Primary audience:
+Other audiences:
+
+2. PURPOSE AND SUCCESS
+What is the main purpose of this page?
+What should the visitor understand?
+What is the primary action?
+Primary button or link label:
+Where should that action lead?
+Secondary actions:
+How will success be measured?
+
+3. SEARCH AND DISCOVERY
+Primary target keyword/query:
+Secondary keywords and natural variants:
+Search intent:
+Questions this page should answer:
+Geographic or language target, if applicable:
+Preferred title tag:
+Meta description direction or draft:
+Canonical URL, if known:
+
+4. CONTENT REQUIREMENTS
+Approved page facts and claims:
+Required sections, in priority order:
+Required copy or source material:
+Proof, sources, or evidence to include:
+Relevant policies, limitations, or disclaimers:
+Internal links to include:
+External references to include:
+Content that must not be changed:
+Content to avoid:
+
+5. PAGE STRUCTURE
+Suggested section order:
+1.
+2.
+3.
+4.
+5.
+
+Page heading (H1):
+The H1 must exactly match the primary target keyword/query entered above. If this produces an inaccurate or misleading heading, flag the mismatch for owner review rather than changing the keyword or writing misleading content.
+
+Supporting headings or key messages:
+Primary CTA location:
+Related content or next step:
+
+6. VISUAL ASSETS
+Images, video, or illustrations needed:
+Existing asset file names or locations:
+What each asset depicts:
+Approved image credits or usage rights:
+Alt text requirements or subject notes:
+Image filename keyword for this page:
+Assets that are missing or must remain placeholders:
+
+7. FUNCTIONAL REQUIREMENTS
+Forms, fields, and submission destination:
+Filters, search, or sorting:
+Tabs, menus, accordions, or other interactions:
+Product or service selection behavior:
+Required loading, empty, error, success, or unavailable states:
+Mobile-specific behavior:
+Integrations or data sources:
+
+8. LOCALIZATION AND ACCESSIBILITY
+Page language:
+Market or region:
+Localized currency, units, dates, or contact details:
+Accessibility considerations:
+Keyboard or assistive technology needs:
+Reduced-motion or other preferences:
+
+9. DESIGN NOTES
+Relationship to overall design brief:
+Page-specific layout needs:
+Content density or reading needs:
+Reference examples and what to learn from them:
+Patterns to avoid on this page:
+
+10. OPEN QUESTIONS — DO NOT GUESS
+Question:
+Why it matters:
+Placeholder wording or behavior:
+Owner:
+
+[Repeat as needed]
+
+11. PAGE REVIEW CHECKLIST
+[ ] Page purpose and primary action are clear.
+[ ] Content is based on approved facts; no claims or proof were invented.
+[ ] Primary and secondary search targets fit the page intent.
+[ ] Exactly one H1 is present and exactly matches the page's primary target keyword/query.
+[ ] Headings are logical and content answers the listed questions.
+[ ] Images are relevant, accurately named, and all references work.
+[ ] Links, forms, interactions, and page states work on mobile and desktop.
+[ ] Open items and placeholders are reported for review.
+
+[Copy the PAGE BRIEF section for each page.]
