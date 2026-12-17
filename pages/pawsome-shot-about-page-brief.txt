@@ -3,8 +3,8 @@ PAWSOME SHOTS — ABOUT RYAN PAGE BRIEF
 Page name: About Ryan
 Purpose: Introduce photographer Ryan and help visitors understand his relevant approach and experience.
 Audience: Dog owners in the San Diego area.
-Primary target keyword/query: TBD — owner input needed.
-H1: TBD until the exact primary target keyword is confirmed.
+Primary target keyword/query: Unimportant for the current phase; leave unset and do not ask now.
+H1: Use a clear, natural heading based on the approved page content; keyword matching is unimportant for the current phase.
 Primary action: Contact Ryan about booking; CTA wording/destination TBD.
 Content — use Ryan’s supplied first-person biography without inventing details:
 
