@@ -1,0 +1,114 @@
+REUSABLE WEBSITE UI/UX STANDARDS
+Prompt reference for AI website builders and vibe coding tools
+Version: December 2026
+
+PURPOSE
+Use this document when designing, building, or improving websites across business and service sites, ecommerce, blogs and publishing, portfolios, nonprofits, SaaS products, marketplaces, and other web experiences. The goal is a clear, distinctive, usable interface shaped by the actual project, not a default AI-generated aesthetic.
+
+PROJECT BRIEF — COMPLETE BEFORE DESIGN
+- Project/site name:
+- Website type and what it offers:
+- Main audience(s):
+- What users need to accomplish:
+- Primary action or conversion:
+- Secondary actions:
+- Brand personality in a few specific words:
+- Existing brand assets, colors, fonts, or design system:
+- Existing pages/components that must be preserved:
+- Content, product images, photography, or data available:
+- Required pages and key content for each:
+- Accessibility, localization, device, or technical constraints:
+- Reference sites or designs, if any, and what specifically works about them:
+- Explicit dislikes or project-specific restrictions:
+
+If essential information is missing, inspect the supplied content and existing project first. Ask only for details that materially affect the design. Do not invent brand history, customer quotes, product capabilities, performance claims, metrics, trust badges, availability, or customer counts. If work must proceed with incomplete details, make conservative choices and mark assumptions for review.
+
+MASTER DESIGN PROMPT
+Study this project’s purpose, audience, content, and constraints before choosing a visual direction. Build an interface that makes the most important user tasks obvious and easy. Make design decisions that fit this specific project; do not start from a generic landing page or dashboard template and decorate it.
+
+Before implementation, define a short design direction: the intended feel, layout logic, typography approach, color roles, image treatment, and the reason those choices fit the audience and offering. Then apply the direction consistently across pages and states. Use provided brand assets when available. When no visual references or brand system are supplied, choose a restrained, coherent direction appropriate to the business and content rather than defaulting to familiar AI design tropes.
+
+Design for real content and real states. Use the supplied copy, images, data, and product details. If assets or content are missing, use clearly identified placeholders during development and report them; do not create fake testimonials, portraits, logos, metrics, activity indicators, ratings, or customer proof. Ensure the finished interface is responsive, accessible, and complete across relevant states, not just an attractive desktop first screen.
+
+1. VISUAL DIRECTION AND DISTINCTIVENESS
+- Start with audience, purpose, content, and brand before selecting colors, type, layout, or decoration.
+- Create a small visual system with deliberate color roles, type styles, spacing, borders, and component treatments. Keep hierarchy and spacing consistent across the site.
+- Use contrast and variation purposefully: a strong editorial layout, a focused product interface, a warm service brand, or another direction suited to the project. Do not make every site look like the same software startup.
+- Prefer a few meaningful visual decisions over layers of decoration. Every graphic treatment should help users understand hierarchy, status, action, or brand.
+- Use real brand assets and approved project imagery where supplied. If none exist, favor relevant product imagery, diagrams, screenshots, illustrations, or typography-led layouts over generic stock-looking portraits.
+- Do not fabricate people, customer photos, logos, interface screenshots, product packaging, or places and present them as real. Label illustrative or placeholder material clearly.
+- Make layouts feel intentional through alignment, proportion, whitespace, and content rhythm. Avoid random asymmetry, oversized empty areas, and decorative elements that compete with the task.
+
+2. PATTERNS TO AVOID
+Do not add these by default. Use one only if the project has a clear functional reason and the treatment is accurate and useful.
+- Excessive pill tags, badges, chips, and rounded capsules. Use plain text, tabs, filters, or compact labels when those patterns better fit the task.
+- Pulsing status dots or fake live activity, especially generic messages such as “All systems operational.” Show status only when real, current status information exists and users need it.
+- Decorative zero-padded counters such as “01,” “02,” and “03” when they do not represent actual ordered steps, sections, or data.
+- Heavy em-dash cadence in interface copy. Write naturally and use punctuation sparingly; do not use dashes to manufacture a polished or dramatic tone.
+- Awkward line breaks inserted only to make a hero statement look dramatic. Let text wrap naturally at responsive widths; use deliberate line breaks only when they improve meaning and composition across screen sizes.
+- Inconsistent type scales, arbitrary font sizes, or too many font weights. Define and reuse a compact, responsive type scale with clear roles.
+- Giant vanity metrics such as “10M+” with tiny labels, unless the number is verified, meaningful to the audience, and explained clearly at readable size.
+- Unrequested FAQ blocks. Add FAQs only when they answer real user questions and fit the content strategy; do not append them to every page as filler.
+- Stock-looking portraits or generic corporate people imagery. Use authentic, approved photography where available; otherwise choose a suitable non-photographic direction.
+- Generic gradients, glowing blobs, glass effects, excessive shadows, and floating decorative shapes without a project-specific purpose.
+- Repeated rows of identical rounded cards when a simpler list, table, editorial layout, comparison, or direct page section would communicate better.
+- Fake testimonial carousels, invented star ratings, fake logos, fabricated customer counts, or trust marks without evidence.
+- Sticky banners, popups, motion, autoplay, or attention-grabbing effects that interrupt the user without a clear need.
+
+3. INFORMATION ARCHITECTURE AND CONTENT
+- Organize pages around user goals. Give each page one primary purpose and a clear next action where appropriate.
+- Make navigation labels specific and predictable. Keep global navigation concise and distinguish primary from secondary actions.
+- Put essential information before decorative or promotional material. Make headings, labels, and button text explain what happens next.
+- Keep interface copy concise, specific, and human. Use verbs for actions and plain language for errors, instructions, and confirmations.
+- Preserve supplied meaning, product facts, legal wording, and brand voice. Do not rewrite important claims or policies without authorization.
+- Avoid filler copy, generic slogans, repeated feature claims, fake urgency, and vague calls to action such as “Learn more” when a more specific label fits.
+- Use consistent terminology for the same feature, item, action, or concept throughout the site.
+- Design empty, loading, error, success, unavailable, and permission states when applicable. Explain what happened and offer a useful next step.
+
+4. TYPE, LAYOUT, AND RESPONSIVE BEHAVIOR
+- Establish a consistent type scale for display, page headings, section headings, body, labels, and supporting text. Test real copy at narrow and wide sizes.
+- Maintain readable line lengths, line heights, and contrast. Do not shrink essential labels or supporting information to preserve a visual composition.
+- Use a consistent spacing system and align elements to a clear grid. Let content determine layout; do not force every page into the same hero-plus-card arrangement.
+- Design for small screens as a first-class layout. Reflow navigation, tables, forms, images, and actions without clipping, overlap, tiny tap targets, or horizontal scrolling unless the content genuinely requires it.
+- Use responsive images and appropriate crop behavior. Keep important subjects visible at different aspect ratios.
+- Ensure long headings, translated copy, user-generated content, and validation messages do not break the layout.
+
+5. INTERACTION AND ACCESSIBILITY
+- Use semantic HTML and native controls where appropriate. Interactive elements must be operable by keyboard and have visible focus states.
+- Provide accessible names and labels for controls, meaningful alt text for informative images, and empty alt text for decorative images.
+- Maintain sufficient text and control contrast. Do not use color alone to communicate status, errors, selection, or required fields.
+- Support reduced-motion preferences. Avoid unnecessary animation; ensure motion does not block reading or interaction.
+- Make targets comfortable to use on touch screens. Give links, buttons, inputs, and menus clear hover, focus, active, disabled, and error states as appropriate.
+- Use forms with persistent labels, clear required/optional indicators, helpful validation, and confirmation after submission. Preserve entered data when an error can be corrected.
+- Use dialogs, menus, accordions, tabs, and carousels only when they improve the task. Ensure keyboard behavior, focus handling, and accessible state announcements work correctly.
+- Do not use placeholder text as the only form label. Do not rely on hover for essential information.
+
+6. GUIDANCE BY SITE TYPE
+- Business and service sites: explain services, fit, process, service area, contact options, and next steps. Make inquiry actions clear without using fake urgency or unsupported claims.
+- Ecommerce: make product selection, variant differences, price, availability, shipping, returns, and checkout understandable. Keep product photos and controls consistent. Make cart and purchase feedback clear.
+- Blogs and publishers: prioritize reading comfort, clear bylines and dates where relevant, useful topic navigation, and restrained related-content prompts. Avoid layout interruptions that obscure the article.
+- Portfolios and creative sites: let the work lead. Provide readable project context and make navigation between projects clear. Do not add invented client marks or results.
+- SaaS and software: prioritize task completion, clear navigation, understandable controls, useful onboarding, and honest product states. Avoid dashboard metrics or status indicators that do not reflect real data.
+- Nonprofits: make the mission and ways to participate clear, explain donation amounts and recurring terms transparently, and use real program evidence and imagery.
+- Marketplaces: communicate roles, listing details, filters, trust and safety information, transaction steps, and error handling consistently for each participant.
+
+7. QUALITY REVIEW BEFORE HANDOFF
+Review the actual built pages, not only a mockup or component preview. Check:
+- Does the visual direction fit this project and feel distinct from a generic template?
+- Can a new visitor quickly understand what the site offers and what to do next?
+- Are headings, controls, spacing, colors, images, and interaction patterns consistent?
+- Are there any of the listed AI-isms, fake claims, invented content, or decorative elements without a purpose?
+- Do real page lengths and content fit the layouts? Check narrow mobile, tablet, and desktop widths.
+- Are keyboard use, focus, contrast, labels, alt text, reduced motion, and error states addressed?
+- Are buttons and links functional and specific? Do loading, empty, error, and success states behave clearly?
+- Are there awkward text wraps, broken image crops, clipped content, visual collisions, or inconsistent type sizes?
+- Are all placeholders clearly identified for replacement?
+
+FINAL REQUEST TO THE WEBSITE BUILDER
+Before finishing, provide:
+1. The design direction and the project details that informed it.
+2. The pages and reusable components created or changed.
+3. The responsive and accessibility behaviors implemented.
+4. Any placeholders, missing assets, unconfirmed facts, or unfinished states that need owner input.
+5. Any known UI issues or technical limitations.
+6. A concise handoff checklist for reviewing the result on mobile and desktop.
