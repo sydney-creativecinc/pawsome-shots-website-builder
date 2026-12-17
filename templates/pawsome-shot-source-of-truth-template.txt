@@ -1,0 +1,113 @@
+PROJECT SOURCE OF TRUTH
+Reusable project facts, decisions, and constraints for AI website builders
+
+Version:
+Last updated:
+Project owner:
+Status: Draft / Approved
+
+INSTRUCTIONS FOR THE AI BUILDER
+Use this document as the authoritative source for project facts and decisions.
+Do not invent or infer missing business facts, prices, policies, credentials,
+testimonials, metrics, locations, or product capabilities.
+If information is marked TBD, keep it as a clearly labeled placeholder and
+list it for owner review.
+If sources conflict, flag the conflict instead of choosing one silently.
+
+1. PROJECT OVERVIEW
+Organization or project name:
+Website URL:
+What the organization does:
+Primary products or services:
+Primary business goal:
+Primary website action:
+Other important actions:
+
+2. AUDIENCES
+Audience:
+Their needs or problems:
+What they need to know before taking action:
+Important exclusions or limitations:
+
+[Repeat for each audience]
+
+3. APPROVED BUSINESS FACTS
+Fact:
+Approved wording:
+Source or approver:
+Last verified:
+
+[Repeat as needed]
+
+4. PRODUCTS OR SERVICES
+Name:
+Description:
+Who it is for:
+What is included:
+Price or pricing method:
+Availability:
+Limitations or exclusions:
+Related policies:
+Approved claims:
+
+[Repeat for each product or service]
+
+5. LOCATIONS AND MARKETS
+Location or market:
+Address or service area:
+Contact details:
+Hours:
+Languages:
+Currency and units:
+Availability or restrictions:
+
+[Repeat as needed]
+
+6. BRAND AND WRITING
+Brand personality:
+Preferred tone:
+Words or phrases to use:
+Words or claims to avoid:
+Approved tagline:
+Writing examples:
+Existing brand colors, fonts, and logo files:
+
+7. TRUST AND EVIDENCE
+Approved credentials:
+Approved case studies or results:
+Approved testimonials and permission status:
+Research, sources, or documentation:
+Claims requiring qualification:
+
+8. POLICIES AND REQUIREMENTS
+Shipping, returns, cancellation, or refund policy:
+Privacy and consent requirements:
+Accessibility requirements:
+Legal or regulatory wording:
+Required disclaimers:
+Platform or integration requirements:
+Content that must remain unchanged:
+
+9. SITE-WIDE DECISIONS
+Preferred contact method:
+Primary call to action:
+Navigation requirements:
+SEO/AEO guide to follow:
+UI/UX standards guide to follow:
+Analytics or measurement requirements:
+
+10. OPEN ITEMS — DO NOT GUESS
+Question or missing fact:
+Pages or features affected:
+Placeholder wording to use:
+Person responsible:
+Needed by:
+
+[Repeat for each open item]
+
+11. CHANGE LOG
+Date:
+What changed:
+Approved by:
+
+[Repeat for each update]
