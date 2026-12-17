@@ -3,8 +3,8 @@ PAWSOME SHOTS — THE EXPERIENCE PAGE BRIEF
 Page name: The Experience
 Purpose: Explain what a client and dog can expect during a studio portrait session.
 Audience: Dog owners in the San Diego area.
-Primary target keyword/query: TBD — owner input needed.
-H1: TBD until the exact primary target keyword is confirmed.
+Primary target keyword/query: Unimportant for the current phase; leave unset and do not ask now.
+H1: Use a clear, natural heading based on the approved page content; keyword matching is unimportant for the current phase.
 Primary action: Contact Ryan about booking; CTA wording/destination TBD.
 
 SESSION PROCESS — use the owner-provided details
@@ -24,4 +24,4 @@ EVERY SESSION GIVES BACK
 Ten percent of every session goes to dog rescue organizations, including Animal Pad of San Diego, Frosted Faces for Senior Dogs, Helen Woodward Animal Rescue, and IFAW. Dogs age seven and older receive a Senior Package. Price and exact inclusions: TBD.
 Ryan volunteers for intake photography with the San Diego Humane Society and Hearts Speak to help dogs find homes.
 
-Pricing, appointment booking/confirmation steps, availability, cancellation/refund policies, and other terms remain TBD. Only include facts the owner confirms. Testimonials may be used as supplied in the source of truth.
+Pricing, appointment booking/confirmation steps, availability, cancellation/refund policies, and exact service-area boundaries are unimportant for the current phase; do not ask now or block the current build. Only include facts the owner confirms. Testimonials may be used as supplied in the source of truth.
