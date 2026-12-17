@@ -1,36 +1,18 @@
-# Website Builder Prompt Toolkit
+# Pawsome Shots Website Builder
 
-Reusable standards and brief templates for guiding AI website builders toward accurate, usable, distinctive websites.
+Project-specific prompts and briefs for the Pawsome Shots website, a fine art studio pet portrait photography business in San Diego, California.
 
-## What's included
+## Project files
 
-### Guides
-- `guides/seo-aeo-standards.txt` — SEO and AEO requirements, keyword worksheet, and builder instructions.
-- `guides/ui-ux-standards.txt` — UI/UX principles and design patterns to avoid.
+- `guides/pawsome-shot-seo-aeo-standards.txt` — reusable search and answer engine standards.
+- `guides/pawsome-shot-ui-ux-standards.txt` — reusable UI/UX standards and design patterns to avoid.
+- `templates/pawsome-shot-source-of-truth-template.txt` — Pawsome Shots facts, contact information, and approved testimonials.
+- `templates/pawsome-shot-website-design-brief-template.txt` — visual direction and site-wide decisions.
+- `templates/pawsome-shot-page-by-page-brief-template.txt` — reusable page requirements template.
+- `pages/` — one brief for each planned website page.
+- `assets/pawsome-shot-README.txt` — instructions for approved production assets.
+- `references/design-inspiration/pawsome-shot-README.txt` — instructions for inspiration-only references.
 
-### Templates
-- `templates/source-of-truth-template.txt` — approved project facts, policies, and decisions.
-- `templates/website-design-brief-template.txt` — site-wide visual and interaction direction.
-- `templates/page-by-page-brief-template.txt` — repeatable requirements for each page.
+The brand colors provided are `#2D383D`, `#5B666A`, `#B1B6BA`, and `#E0E4E6`. The owner will add the approved logo and real photographs manually to the asset folders.
 
-### Project files
-- `references/design-inspiration/` — examples for inspiration only. Do not treat these as approved website assets.
-- `assets/` — approved assets intended for the site. Organize images in page-specific folders and place reusable images in `assets/images/shared/`.
-- `examples/` — completed sample briefs, if useful.
-
-## Recommended workflow
-
-1. Copy the templates into a project-specific folder or repository.
-2. Complete the source-of-truth document with verified facts and mark unknowns `TBD`.
-3. Complete the design brief and one page-by-page brief for every planned page.
-4. Add approved production assets to `assets/`. Keep inspiration material under `references/` and outside the publishable website directory.
-5. Point the AI builder to the source of truth, design brief, relevant page briefs, and both standards guides.
-6. Ask it to report assumptions, missing information, changed files, and review items before launch.
-
-## Asset guidance
-
-Add a `README.txt` alongside reference images and approved assets to describe each file, intended use, credits or license, and any cropping or editing limits. Use descriptive filenames. Never copy inspiration images into the website unless their use is authorized and explicitly approved.
-
-## Using the toolkit
-
-The standards guides are reusable. Make project-specific copies of the templates so the generic originals stay unchanged. Keep sensitive credentials and private customer data out of this repository.
+Use `TBD` for details not yet confirmed. Do not invent session details, pricing, hours, business credentials, or other claims. The contact form should contain only Name, Phone, and Email fields. “Contact” and “Contact Us” refer to the same page.
