@@ -1,0 +1,190 @@
+WEBSITE SEO + AEO PROMPT GUIDE
+Reusable instructions for AI website builders and vibe coding tools
+Version: December 2026
+
+PURPOSE
+Use this guide as a reusable prompt when planning, building, or improving a website. Replace bracketed details with project information. Keep the SEO and AEO requirements as separate workstreams, while recognizing that clear, useful, crawlable pages support both.
+
+PROJECT INPUTS TO PROVIDE
+- Website or organization name: [name]
+- Website type: [business/service, ecommerce, blog/publisher, portfolio, nonprofit, SaaS, marketplace, other]
+- Products, services, topics, and differentiators: [details]
+- Intended audiences and their needs: [details]
+- Primary markets, service areas, and languages: [details]
+- Primary conversion or user action: [purchase, inquiry, booking, signup, reading, other]
+- Existing domain, platform, and content to preserve: [details]
+- Legal, privacy, accessibility, or industry constraints: [details]
+- Competitors or comparable sites, if known: [details]
+
+MASTER PROMPT
+Build or improve this website using the requirements below. First inspect the project and identify its framework, routes, existing content, and constraints. Preserve working behavior and brand decisions unless a stated requirement calls for a change. Do not invent company facts, credentials, reviews, prices, locations, statistics, product features, or claims. Ask for missing facts when they are necessary; otherwise use clearly marked placeholders that can be replaced before launch.
+
+Create useful, accessible, mobile-friendly pages for people first. Implement the SEO and AEO sections below as distinct checklists. Use semantic HTML, server-rendered or statically rendered meaningful page content where practical, and ensure important content works without requiring a search engine to perform complicated interaction. Avoid keyword stuffing, doorway pages, hidden text, fabricated structured data, mass-produced low-value pages, and promises of rankings or AI citations.
+
+SECTION 1 — SEO (TRADITIONAL SEARCH ENGINE OPTIMIZATION)
+
+1. Site structure and URLs
+- Plan a clear hierarchy: home page, meaningful category or service pages, and specific detail pages.
+- Give every important page a stable, descriptive, readable URL. Use lowercase words and hyphens; avoid unnecessary parameters and opaque IDs.
+- Keep navigation understandable and link important pages through ordinary crawlable links.
+- Add breadcrumbs where they help people understand location in the site.
+- Avoid creating multiple near-identical pages targeting minor keyword variations. Consolidate overlapping content.
+- Create custom useful 404 and, where relevant, 410 responses. Redirect permanently moved pages to the closest relevant replacement; do not redirect everything to the home page.
+
+2. Page-level metadata and content
+- Give each indexable page a unique, accurate title element that describes the page and, where natural, the organization or product.
+- Write a concise, truthful meta description that summarizes the page and helps a searcher decide whether to visit. It is a snippet suggestion, not a ranking guarantee.
+- Use exactly one H1 element per page. Its visible text must exactly match that page’s primary target keyword/query as entered in the worksheet, including the same wording and word order. Use logical H2/H3 headings beneath it. Confirm that the exact-match H1 still accurately describes the page; if it does not, flag the keyword/page mismatch for correction rather than silently changing the keyword or writing misleading content.
+- Put the page’s subject and useful information in visible text. Use the phrases audiences naturally use, including relevant synonyms, without repetition for its own sake.
+- Make each page satisfy a distinct user need. Add original specifics: process, expertise, comparisons, examples, specifications, policies, or firsthand knowledge where applicable.
+- Cite or link to reliable sources for claims when appropriate. Identify authors or reviewers where expertise and accountability matter. Keep time-sensitive facts current.
+- Make images meaningful and high quality. Use descriptive filenames when practical, concise contextual alt text for informative images, and empty alt text for decorative images. Do not stuff alt text with keywords.
+- Provide captions or transcripts for meaningful video/audio where appropriate. Ensure essential information is not available only inside an image, animation, or video.
+- Do not generate fake reviews, credentials, author biographies, experience, or first-hand testing.
+
+3. Technical crawlability and indexation
+- Ensure every page intended for search can be reached through internal links and returns a successful HTTP response.
+- Render meaningful text and links in the delivered page. For JavaScript apps, ensure routes load directly, page titles and canonical URLs update per route, and search engines can access the rendered content. Prefer server-side rendering or static generation when appropriate to the stack.
+- Do not block essential pages, CSS, or JavaScript resources needed to render them. Configure robots.txt carefully; it controls crawling, not guaranteed removal from an index.
+- Set a self-referencing canonical URL for each preferred page where appropriate. Use canonicals consistently; do not canonicalize unrelated pages to one URL.
+- Add an XML sitemap containing canonical, indexable URLs that return successfully. Keep it updated and reference it in robots.txt. A sitemap aids discovery; it does not guarantee indexing.
+- Use noindex only when a page should not appear in search. Do not rely on robots.txt to hide a URL that is already known to search engines.
+- Use HTTPS, one preferred hostname, and consistent redirects from alternate protocol/host versions.
+- Prevent accidental indexation of staging, private, duplicate, filter, internal search, and thin utility pages. Preserve useful user-facing functions while controlling indexation appropriately.
+- Set correct status codes, language declarations, and mobile viewport behavior. Avoid broken links, redirect chains, and soft 404s.
+- Optimize performance and Core Web Vitals: limit unnecessary JavaScript, large images, render-blocking resources, layout shifts, and slow server responses. Treat these as user experience and quality improvements, not guaranteed ranking switches.
+
+4. Structured data
+- Add structured data only when it accurately represents visible page content and matches a currently supported schema type and search feature.
+- Select types relevant to actual content, such as Organization, LocalBusiness, Product, Article, BreadcrumbList, Event, or a valid subtype when applicable. Follow each search engine’s current eligibility rules.
+- Keep structured data synchronized with visible names, prices, availability, ratings, dates, and other facts. Never invent ratings or mark up hidden/misleading content.
+- Validate syntax and eligibility before launch. Structured data can make a page eligible for certain search displays; it does not guarantee a rich result or improved ranking.
+
+5. Internal links and discovery
+- Link related pages using descriptive anchor text that tells users what to expect. Avoid repetitive exact-match anchors.
+- Link from high-level pages to important details and back through useful navigation or breadcrumbs.
+- Add relevant links to authoritative external resources when they help users.
+- Make pagination, faceted navigation, and filters usable. Prevent combinations from producing unlimited duplicate URLs; choose canonical/noindex/URL strategies deliberately.
+
+6. Adapt by website type
+- Business and service sites: create a distinct page for each genuinely different service and audience need. Explain deliverables, process, qualifications, geographic availability, limitations, and contact options.
+- Ecommerce: provide unique product names, descriptions, specifications, images, variants, price, currency, stock status, shipping, returns, and clear category navigation. Keep product feed/catalog data consistent with page content. Handle discontinued items and out-of-stock products transparently. Avoid copying manufacturer descriptions without adding useful detail.
+- Blogs and publishers: publish original, accountable work with clear author/editor information, dates when meaningful, references, and a maintainable topic structure. Update or consolidate stale overlapping pages when there is real value to do so.
+- Portfolios and creative sites: show the work itself, context, role, process, and outcomes that can be truthfully shared; provide text descriptions for visual work.
+- SaaS and software: explain features, use cases, compatibility, pricing, security claims, and documentation accurately. Provide stable, searchable docs pages.
+
+7. Local SEO
+- Use accurate, consistent organization name, address, phone, hours, and service-area information wherever shown. Do not create fake offices or locations.
+- Build a useful location page for each real location. Give each page genuinely location-specific information; do not clone pages with only city names changed.
+- Clearly state whether the business serves customers at a storefront, visits them, or operates online. Do not publish a residential address when it should remain private.
+- Add appropriate LocalBusiness structured data only for real entities and accurate visible details.
+- Support the owner in claiming and maintaining relevant business profiles and map listings. Keep categories, contact details, hours, service areas, and website URL accurate; never fabricate or incentivize reviews in misleading ways.
+- Make contact details and directions easy to use on mobile. Add local context only where it is useful and truthful.
+
+8. International and multilingual SEO
+- Decide whether audiences need separate language, country, or regional versions. Use a clear URL plan (such as subdirectories, subdomains, or country domains) and apply it consistently.
+- Provide genuinely translated and culturally appropriate content; do not publish machine-translated pages without competent review.
+- Set the page’s correct HTML lang attribute. Use hreflang annotations for equivalent localized pages when applicable, with valid language/region codes, reciprocal references, and a self-reference. Keep each page canonical to itself unless there is a specific reason otherwise.
+- Provide a user-visible language/region selector and avoid forcing visitors to a version based only on IP address. Allow search crawlers and users to reach each version.
+- Localize currency, units, dates, shipping, legal terms, contact information, and examples accurately. Do not use one generic page as a substitute for markets with materially different offerings.
+
+9. Measurement and maintenance
+- Make it possible for the owner to connect Google Search Console and Bing Webmaster Tools and verify the domain. Do not add unknown account IDs or expose private credentials.
+- Where requested, support privacy-conscious analytics with consent and disclosure appropriate to the site's markets and applicable rules.
+- Track useful outcomes such as qualified visits, leads, sales, and signups as well as impressions, clicks, and index coverage. Do not define success solely as rankings.
+- Provide a short launch checklist to inspect page titles, indexation settings, redirects, sitemap, robots.txt, canonical tags, structured data, mobile rendering, forms, and analytics configuration.
+
+SEO ACCEPTANCE CHECKLIST
+[ ] Every page has exactly one H1, and its text exactly matches that page’s primary target keyword/query; H2/H3 headings follow a logical hierarchy.
+[ ] Search engines can crawl and render important content and direct page URLs.
+[ ] Canonicals, robots directives, status codes, redirects, sitemap, and preferred host are coherent.
+[ ] Mobile layout, accessibility basics, and page performance are addressed.
+[ ] Structured data is valid, truthful, visible-content-matched, and optional where irrelevant.
+[ ] Local details and business profiles are accurate, if applicable.
+[ ] Language versions and hreflang are coherent, if applicable.
+[ ] No invented facts, reviews, locations, or ranking guarantees are present.
+
+SECTION 2 — AEO (ANSWER ENGINE OPTIMIZATION)
+
+AEO means making trustworthy site information easy for answer engines and AI-assisted search experiences to find, understand, attribute, and cite. It cannot guarantee that a system will use or cite a page. Continue to follow SEO fundamentals because many answer features rely on searchable, crawlable web content.
+
+1. Build answerable pages
+- Identify real questions audiences ask before, during, and after choosing a product, service, or topic. Use support conversations, sales questions, search data, and subject expertise when available; do not invent query demand.
+- Make the page’s purpose and the direct answer clear near the relevant question. Follow a short answer with evidence, context, steps, limitations, examples, and links to deeper information.
+- Use descriptive headings for questions or subjects where natural. Write in clear, specific language that can stand alone when excerpted, while keeping necessary context on the page.
+- Separate distinct questions into logical sections. Use lists, tables, definitions, comparison criteria, and numbered steps only when they make information easier to understand.
+- State who, what, where, when, and under what conditions for time-sensitive or qualified claims. Add dates or update information when it genuinely helps readers assess freshness.
+- Make original information easy to identify: firsthand expertise, primary data, original research, methodology, examples, product documentation, or attributable quotations.
+- Clearly distinguish facts, recommendations, opinion, estimates, and assumptions. Explain uncertainty, tradeoffs, exclusions, and when an answer depends on context.
+
+2. Make entities and sources understandable
+- Use consistent names for the organization, people, products, services, and locations across the site.
+- Explain uncommon terms and relationships between products, services, locations, and the organization.
+- Provide clear organization and author/about/contact information appropriate to the site. Keep authorship and credentials verifiable.
+- Link claims to primary or authoritative evidence where appropriate. Prefer original sources over repeating unsourced claims.
+- Keep important facts in accessible HTML text. Do not put the only answer inside a PDF, image, client-only widget, or script that fails to render.
+
+3. Structure and technical access
+- Use semantic headings, paragraphs, lists, tables, captions, and descriptive link text. Ensure page text is selectable and not hidden behind interaction.
+- Keep pages fast, stable, directly addressable, and easy to crawl. Return useful content at the canonical URL and avoid access barriers that unintentionally prevent retrieval.
+- Use structured data when appropriate for the content, following the SEO section. There is no universal special AEO or AI schema that guarantees citations.
+- Maintain an accurate sitemap and internal links so new and updated pages can be discovered.
+- Review robots.txt and any platform, firewall, CDN, or bot controls. Decide deliberately which crawlers the site owner wants to permit. Policies and crawler names differ by provider and change over time; verify current official documentation before adding or blocking named bots. Do not assume that blocking a training crawler is the same as blocking a search/retrieval crawler.
+- Respect the site's licensing, privacy, and content access choices. Do not add instructions claiming that a bot must cite or rank a page.
+
+4. Content by site type
+- Business/service: answer who the service is for, what is included, how it works, eligibility, service area, price basis, timing, limitations, and how to start. Only state details the business confirms.
+- Ecommerce: answer compatibility, sizing, materials, ingredients, use, maintenance, availability, shipping, returns, and meaningful comparisons. Keep product data current and consistent.
+- Blogs/publishers: answer the topic with original reporting or expertise, identify sources, distinguish news from analysis, and show publication/update dates where useful.
+- SaaS/software: provide task-based documentation, requirements, supported integrations, version notes, troubleshooting, and clear feature boundaries.
+- Local: state precise service locations, hours, access, and contact options consistently. Answer local questions only for areas actually served.
+- International: publish the answer in the appropriate language and market context, with localized details rather than a literal translation that changes meaning.
+
+5. AEO tracking and review
+- Monitor referral traffic and conversions from answer experiences when available. Use server logs and platform reporting where lawful and practical; attribution may be incomplete.
+- Periodically review representative user questions in relevant answer engines. Record whether the site is discoverable, whether cited facts are accurate, and whether the destination page answers the question. Results vary by query, location, language, personalization, and time.
+- Correct factual gaps and errors on the site itself. Do not create pages solely to manipulate citation tests or publish unsupported claims about AI rankings.
+- Treat third-party AEO score tools as directional diagnostics, not authoritative ranking measures.
+
+AEO ACCEPTANCE CHECKLIST
+[ ] Important audience questions are answered clearly, accurately, and with useful context.
+[ ] Claims have attributable evidence where needed; uncertainty and limitations are clear.
+[ ] Organization, authors, products, services, and locations are named consistently.
+[ ] Answers are available as crawlable, accessible page text with descriptive headings.
+[ ] Content is original or adds meaningful expertise; no fabricated citations or credentials.
+[ ] Crawler access choices are deliberate and based on current provider documentation.
+[ ] No promise of inclusion, citation, or ranking is made.
+
+FINAL REQUEST TO THE WEBSITE BUILDER
+Before finishing, summarize:
+1. Pages/routes created or changed.
+2. SEO requirements implemented and any owner actions still needed.
+3. AEO requirements implemented and any owner actions still needed.
+4. Facts or credentials that require owner confirmation.
+5. Any technical limitations that prevent crawlability, rendering, measurement, or localization.
+6. A concise manual launch checklist. Do not claim that search indexing, ranking, rich results, or AI citations are guaranteed.
+
+PER-PAGE KEYWORD AND IMAGE-NAMING WORKSHEET
+Complete one entry for every planned or existing page before asking the builder to optimize it. Use one primary target query per page and a small set of closely related secondary terms. The primary query should match the page's actual purpose and audience intent. Do not force a keyword onto a page that does not satisfy that search need.
+
+Page name:
+Page URL or planned slug:
+Page type:
+Audience and search intent:
+Primary target keyword/query:
+Secondary keywords and natural variants:
+Important questions this page should answer:
+Geographic target, if applicable:
+Existing image files used on this page:
+Image subject/context and useful descriptive terms:
+
+Repeat the worksheet for each page. Assign different primary targets to pages only when their purposes differ. If two pages target the same intent, review whether they should be combined or differentiated before creating more content.
+
+BUILDER COMMAND — APPLY PER-PAGE TARGETS AND RENAME IMAGE FILES
+Using the completed worksheet, optimize each page for its listed primary target keyword/query and relevant secondary terms. Set exactly one H1 element on each page, and make its visible text an exact match for that page’s primary target keyword/query, preserving wording and word order. Use the primary target naturally in the page title, URL slug when appropriate, introductory copy, and relevant image filenames; do not keyword-stuff or change a useful existing URL without an appropriate redirect plan. Check that the exact-match H1 is accurate for the page; flag any mismatch between the keyword and page content instead of misleading visitors.
+
+For every image file used on a page, rename the file to a concise, lowercase, hyphen-separated filename that combines that page's primary target keyword (or a natural shortened form) with an accurate description of the specific image content. Example: for a page targeting "custom kitchen cabinets", name a photo of a walnut cabinet installation "custom-kitchen-cabinets-walnut-installation.jpg". Do not give every image the exact same filename. Use distinct descriptive terms for each image, preserve the correct file extension and format, and never label an image with a keyword that does not describe it.
+
+Before renaming, inspect all references to each image across the project, including page markup, CSS, responsive image sources, content records, and imports. Rename files safely, update every reference, preserve image quality and dimensions, and confirm that no image or page is broken afterward. If an image is shared across pages with different target keywords, use one accurate, neutral filename describing the image rather than renaming it to fit one page's keyword. Do not rename files in a way that overwrites another file. Keep decorative image alt text empty; write concise, accurate alt text for informative images based on what they show, not as a place to repeat target keywords.
+
+For each page, report its primary and secondary targets, the image filenames changed, any shared images left with neutral names, and any references or files that could not be safely updated. Do not invent target keywords: if the worksheet is incomplete, leave the keyword input clearly marked for the site owner rather than guessing.
