@@ -20,7 +20,7 @@ Build a website that helps San Diego-area dog owners understand the fine art stu
 
 1. PROJECT AND AUDIENCE
 Primary audience: Dog owners in the San Diego area.
-What visitors need to do: Understand the session, see portrait examples, learn about Ryan, and contact the studio about booking.
+What visitors need to do: Understand the session, see portrait examples, learn about Ryan, and contact the studio about booking. Exact booking workflow and form destination are unimportant for the current phase.
 Primary action: Contact Ryan about booking a session.
 Other user journeys: TBD.
 
@@ -52,9 +52,7 @@ Pages: Home, About Ryan, Gallery, The Experience, Contact.
 Navigation labels, footer content, and shared components: TBD.
 
 6. COMPONENT AND INTERACTION STANDARDS
-Use one contact form only, on the Contact page. Form fields: Name, Phone, Email. Do not add extra fields unless approved.
-Submission destination, required/optional status, validation, confirmation, and privacy notice: TBD.
-Booking, payment, calendar, gallery, and other integrations: TBD.
+Use one contact form only, on the Contact page. Form fields: Name, Phone, Email. Do not add extra fields unless approved. Submission destination, required/optional status, confirmation, pricing, schedule, policies, and exact service-area boundary are unimportant for the current phase. Do not block the current design on them. Keep operational integrations clearly unconfigured until the owner chooses to address them.
 
 7. RESPONSIVE AND ACCESSIBILITY REQUIREMENTS
 Create responsive mobile, tablet, and desktop layouts. Meet the standards in the UI/UX guide. Detailed accessibility preferences: TBD.
@@ -69,4 +67,4 @@ Follow the full exclusions in the UI/UX guide. Do not use generic stock-looking 
 Platform, domain, integrations, analytics, privacy/legal requirements: TBD.
 
 11. REVIEW AND APPROVAL
-Owner approval required for final copy, photography, exact SEO keywords/H1s, prices/session details, form behavior, testimonials/attributions, and business policies.
+Owner approval required for final copy, photography, and testimonial/attribution accuracy. Exact keywords, pricing, form workflow, business hours, policies, and detailed service-area boundaries are marked unimportant for the current phase and should not block the current build.
